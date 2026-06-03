@@ -1,0 +1,40 @@
+# Entorno virtual
+venv/
+env/
+
+# Variables privadas
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Archivos de base de datos locales
+*.mdf
+*.ldf
+*.db
+*.sqlite
+
+# Modelos generados
+models/*.pkl
+models/*.joblib
+
+# Debug scraping
+data/debug/
+data/raw/
+data/processed/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/

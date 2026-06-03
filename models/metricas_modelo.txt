@@ -1,0 +1,11 @@
+Evaluación del modelo predictivo de precios
+==========================================
+
+Total productos usados: 654
+Modelo: RandomForestRegressor
+MAE: S/ 569.98
+RMSE: S/ 1742.73
+R2: 0.7621
+
+Interpretación:
+El modelo estima el precio esperado de un producto tecnológico a partir de su tienda, categoría, marca y características textuales extraídas del nombre del producto. Luego, el sistema compara el precio real contra el precio estimado para clasificar la conveniencia de compra.
